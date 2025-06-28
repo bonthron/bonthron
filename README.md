@@ -1,5 +1,5 @@
 # home
-### [git.sr.ht/~bonthron](https://git.sr.ht/~bonthron) ###
+### [https://www.bonthron.com](www.bonthron.com) ###
 
 # Sourcehut
 ### [https://git.sr.ht/~bonthron](https://git.sr.ht/~bonthron) ###
