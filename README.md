@@ -1,5 +1,12 @@
-# I've Moved
+# home
 ### [git.sr.ht/~bonthron](https://git.sr.ht/~bonthron) ###
+
+# Sourcehut
+### [https://git.sr.ht/~bonthron](https://git.sr.ht/~bonthron) ###
+
+# Itch
+### [https://bonthron.itch.io/](https://bonthron.itch.io/) ###
+
 
 <br>
 
