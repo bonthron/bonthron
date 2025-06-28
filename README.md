@@ -1,21 +1,12 @@
-# home
+## home
 ### [https://www.bonthron.com](www.bonthron.com) ###
 
-# Sourcehut
+## Sourcehut
 ### [https://git.sr.ht/~bonthron](https://git.sr.ht/~bonthron) ###
 
-# Itch
+## Itch
 ### [https://bonthron.itch.io/](https://bonthron.itch.io/) ###
 
-
-<br>
-
----
-
-## Golf 
-Written in C#. My contribution to Jeff Atwood's project to re-create old 1980 games.   
-### [Golf](https://github.com/coding-horror/basic-computer-games/blob/main/39_Golf/csharp/Program.cs)  
-[github.com/coding-horror/basic-computer-games](https://github.com/coding-horror/basic-computer-games)  
 
 <br>
 
@@ -24,9 +15,14 @@ Written in C#. My contribution to Jeff Atwood's project to re-create old 1980 ga
 Emacs customization to "view the kill ring" without a doubt the most useful thing I've ever written in my life. It's short enough to copy and paste in your dot emacs file.   \
 [www.emacswiki.org/emacs/view-kill.el](https://www.emacswiki.org/emacs/view-kill.el)
 
-
 <br>
 
+## Golf 
+Written in C#. My contribution to Jeff Atwood's project to re-create old 1980 games.   
+### [Golf](https://github.com/coding-horror/basic-computer-games/blob/main/39_Golf/csharp/Program.cs)  
+[github.com/coding-horror/basic-computer-games](https://github.com/coding-horror/basic-computer-games)  
+
+<br>
 
 ## Algorithms + Data Structures 1976
 
